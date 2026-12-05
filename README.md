@@ -18,7 +18,7 @@ Quick Start
 
 ## Local validation
 
-The controller tests run on your own machine. From `operator/`, run
+From `operator/`, run
 `go test ./...` and `go vet ./...`. From the repository root, run `helm lint
 charts/canary-operator` and render each directory under `config/overlays` with
 `kustomize build`.
